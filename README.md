@@ -1,3 +1,3 @@
 # Odin Recipes
 
-Create a basic recipe page using HTML
+Create a basic recipe page using HTML and CSS
